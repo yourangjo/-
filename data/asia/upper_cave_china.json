@@ -1,0 +1,163 @@
+{
+  "site_info": {
+    "site_name": "Zhoukoudian Upper Cave (山頂洞)",
+    "location": {
+      "country": "China",
+      "region": "Beijing, Fangshan District",
+      "coordinates": {
+        "latitude": 39.6858,
+        "longitude": 115.8975
+      }
+    },
+    "chronology": {
+      "period": "Late Upper Paleolithic",
+      "dating": {
+        "bp_range": {
+          "start": 34000,
+          "end": 27000
+        },
+        "method": "C14"
+      }
+    },
+    "excavation_info": {
+      "excavator": "Pei Wenzhong",
+      "year": 1933,
+      "layer": "Upper Cave deposits"
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "ZKD-UC-001",
+      "typology": {
+        "classification_system": "Movius",
+        "primary_category": "Flake Tools",
+        "specific_type": "Side scraper",
+        "subtypes": ["simple", "convex edge"]
+      },
+      "technology": {
+        "blank_type": "flake",
+        "production_technique": "direct percussion",
+        "retouch": {
+          "present": true,
+          "type": ["semi-abrupt"],
+          "location": ["lateral right"]
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "good",
+        "source": "Local source"
+      },
+      "metrics": {
+        "length_mm": 54.3,
+        "width_mm": 38.7,
+        "thickness_mm": 12.4,
+        "weight_g": 28.5,
+        "edge_angle_degrees": 55
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.40,
+        "flatness_index": 3.12
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "good",
+        "use_wear": true,
+        "patina": true
+      },
+      "notes": "Side scraper with continuous retouch along right edge",
+      "references": [
+        "Pei, W. (1939). The Upper Cave industry of Choukoutien. Palaeontologia Sinica, New Series D, 9: 1-58.",
+        "Shang, H. & Trinkaus, E. (2010). The Early Modern Humans from China."
+      ]
+    },
+    {
+      "artifact_id": "ZKD-UC-002",
+      "typology": {
+        "classification_system": "Movius",
+        "primary_category": "Flake Tools",
+        "specific_type": "End scraper",
+        "subtypes": ["thick", "rounded edge"]
+      },
+      "technology": {
+        "blank_type": "flake",
+        "production_technique": "direct percussion",
+        "retouch": {
+          "present": true,
+          "type": ["semi-abrupt"],
+          "location": ["distal"]
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "good",
+        "source": "Local source"
+      },
+      "metrics": {
+        "length_mm": 41.2,
+        "width_mm": 32.8,
+        "thickness_mm": 15.7,
+        "weight_g": 24.3,
+        "edge_angle_degrees": 70
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.26,
+        "flatness_index": 2.09
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "good",
+        "use_wear": true,
+        "patina": true
+      },
+      "notes": "Thick end scraper with steep working edge",
+      "references": [
+        "Pei, W. (1939). The Upper Cave industry of Choukoutien."
+      ]
+    },
+    {
+      "artifact_id": "ZKD-UC-003",
+      "typology": {
+        "classification_system": "Movius",
+        "primary_category": "Flake Tools",
+        "specific_type": "Borer/Perforator",
+        "subtypes": ["pointed tip"]
+      },
+      "technology": {
+        "blank_type": "flake",
+        "production_technique": "direct percussion",
+        "retouch": {
+          "present": true,
+          "type": ["semi-abrupt", "invasive"],
+          "location": ["distal"]
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "excellent",
+        "source": "Local source"
+      },
+      "metrics": {
+        "length_mm": 48.6,
+        "width_mm": 28.3,
+        "thickness_mm": 11.2,
+        "weight_g": 18.7
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.72,
+        "flatness_index": 2.53
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": true
+      },
+      "notes": "Well-formed borer with pointed working tip showing use-wear",
+      "references": [
+        "Pei, W. (1939). The Upper Cave industry of Choukoutien.",
+        "Shang, H. & Trinkaus, E. (2010). The Early Modern Humans from China."
+      ]
+    }
+  ]
+}

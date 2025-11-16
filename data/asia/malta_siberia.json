@@ -1,0 +1,162 @@
+{
+  "site_info": {
+    "site_name": "Mal'ta (Мальта)",
+    "location": {
+      "country": "Russia",
+      "region": "Irkutsk Oblast, Lake Baikal region",
+      "coordinates": {
+        "latitude": 52.9000,
+        "longitude": 103.7000
+      }
+    },
+    "chronology": {
+      "period": "Late Upper Paleolithic",
+      "dating": {
+        "bp_range": {
+          "start": 24000,
+          "end": 15000
+        },
+        "method": "C14"
+      }
+    },
+    "excavation_info": {
+      "excavator": "M. M. Gerasimov",
+      "year": 1928,
+      "layer": "Cultural layer"
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "MAL-UP-001",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Bladelet Tools",
+        "specific_type": "Microblade",
+        "subtypes": ["prismatic", "parallel edges"]
+      },
+      "technology": {
+        "blank_type": "bladelet",
+        "production_technique": "microblade",
+        "retouch": {
+          "present": false,
+          "type": [],
+          "location": []
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "excellent",
+        "source": "Regional source"
+      },
+      "metrics": {
+        "length_mm": 23.7,
+        "width_mm": 5.8,
+        "thickness_mm": 2.1,
+        "weight_g": 0.4
+      },
+      "morphological_indices": {
+        "elongation_ratio": 4.09,
+        "flatness_index": 2.76
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": false,
+        "patina": false
+      },
+      "notes": "Classic Siberian microblade with parallel edges, produced from wedge-shaped core",
+      "references": [
+        "Gerasimov, M. M. (1931). Mal'ta: Paleolithic site. Irkutsk.",
+        "Derevianko, A. P. (1998). The Paleolithic of Siberia: New Discoveries and Interpretations."
+      ]
+    },
+    {
+      "artifact_id": "MAL-UP-002",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Blade Tools",
+        "specific_type": "Burin on truncation",
+        "subtypes": ["oblique truncation"]
+      },
+      "technology": {
+        "blank_type": "blade",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt"],
+          "location": ["distal"]
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "excellent",
+        "source": "Regional source"
+      },
+      "metrics": {
+        "length_mm": 47.8,
+        "width_mm": 22.4,
+        "thickness_mm": 8.9,
+        "weight_g": 11.6
+      },
+      "morphological_indices": {
+        "elongation_ratio": 2.13,
+        "flatness_index": 2.52
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Burin manufactured on obliquely truncated blade",
+      "references": [
+        "Gerasimov, M. M. (1931). Mal'ta: Paleolithic site.",
+        "Derevianko, A. P. (1998). The Paleolithic of Siberia."
+      ]
+    },
+    {
+      "artifact_id": "MAL-UP-003",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Blade Tools",
+        "specific_type": "End scraper on retouched blade",
+        "subtypes": ["carinated"]
+      },
+      "technology": {
+        "blank_type": "blade",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt", "semi-abrupt"],
+          "location": ["distal", "lateral left"]
+        }
+      },
+      "raw_material": {
+        "type": "chert",
+        "quality": "excellent",
+        "source": "Regional source"
+      },
+      "metrics": {
+        "length_mm": 52.3,
+        "width_mm": 26.7,
+        "thickness_mm": 14.2,
+        "weight_g": 22.4,
+        "edge_angle_degrees": 72
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.96,
+        "flatness_index": 1.88
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Carinated end scraper on blade with lateral retouch",
+      "references": [
+        "Derevianko, A. P. (1998). The Paleolithic of Siberia."
+      ]
+    }
+  ]
+}

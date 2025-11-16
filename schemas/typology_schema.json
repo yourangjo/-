@@ -1,0 +1,293 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Late Paleolithic Typological Classification Schema",
+  "description": "Schema for Late Paleolithic lithic typological data",
+  "type": "object",
+  "required": ["site_info", "artifacts"],
+  "properties": {
+    "site_info": {
+      "type": "object",
+      "required": ["site_name", "location", "chronology"],
+      "properties": {
+        "site_name": {
+          "type": "string",
+          "description": "Name of the archaeological site"
+        },
+        "location": {
+          "type": "object",
+          "required": ["country", "region"],
+          "properties": {
+            "country": {
+              "type": "string"
+            },
+            "region": {
+              "type": "string"
+            },
+            "coordinates": {
+              "type": "object",
+              "properties": {
+                "latitude": {
+                  "type": "number",
+                  "minimum": -90,
+                  "maximum": 90
+                },
+                "longitude": {
+                  "type": "number",
+                  "minimum": -180,
+                  "maximum": 180
+                }
+              }
+            }
+          }
+        },
+        "chronology": {
+          "type": "object",
+          "required": ["period"],
+          "properties": {
+            "period": {
+              "type": "string",
+              "description": "Cultural period (e.g., Aurignacian, Gravettian, Magdalenian)"
+            },
+            "dating": {
+              "type": "object",
+              "properties": {
+                "bp_range": {
+                  "type": "object",
+                  "properties": {
+                    "start": {
+                      "type": "number",
+                      "description": "Start date in BP (Before Present)"
+                    },
+                    "end": {
+                      "type": "number",
+                      "description": "End date in BP"
+                    }
+                  }
+                },
+                "method": {
+                  "type": "string",
+                  "enum": ["C14", "AMS", "OSL", "TL", "ESR", "U-series", "stratigraphic"]
+                }
+              }
+            }
+          }
+        },
+        "excavation_info": {
+          "type": "object",
+          "properties": {
+            "excavator": {
+              "type": "string"
+            },
+            "year": {
+              "type": "integer"
+            },
+            "layer": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["artifact_id", "typology"],
+        "properties": {
+          "artifact_id": {
+            "type": "string",
+            "description": "Unique identifier for the artifact"
+          },
+          "typology": {
+            "type": "object",
+            "required": ["primary_category", "specific_type"],
+            "properties": {
+              "classification_system": {
+                "type": "string",
+                "enum": ["Bordes", "Sonneville-Bordes-Perrot", "Movius", "Custom"],
+                "description": "Typological classification system used"
+              },
+              "primary_category": {
+                "type": "string",
+                "enum": [
+                  "Core Tools",
+                  "Flake Tools",
+                  "Blade Tools",
+                  "Bladelet Tools",
+                  "Projectile Points",
+                  "Composite Tools",
+                  "Debitage",
+                  "Other"
+                ]
+              },
+              "specific_type": {
+                "type": "string",
+                "description": "Specific tool type (e.g., End scraper, Burin, Backed blade)"
+              },
+              "subtypes": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "type_number": {
+                "type": "integer",
+                "description": "Numerical code in classification system (e.g., Bordes type number)"
+              }
+            }
+          },
+          "technology": {
+            "type": "object",
+            "properties": {
+              "blank_type": {
+                "type": "string",
+                "enum": ["flake", "blade", "bladelet", "core", "pebble", "fragment"]
+              },
+              "production_technique": {
+                "type": "string",
+                "enum": [
+                  "direct percussion",
+                  "indirect percussion",
+                  "pressure flaking",
+                  "bipolar",
+                  "Levallois",
+                  "prismatic blade",
+                  "microblade"
+                ]
+              },
+              "retouch": {
+                "type": "object",
+                "properties": {
+                  "present": {
+                    "type": "boolean"
+                  },
+                  "type": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": ["abrupt", "semi-abrupt", "flat", "bifacial", "invasive", "backing"]
+                    }
+                  },
+                  "location": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "enum": ["distal", "proximal", "lateral left", "lateral right", "bilateral", "circumferential"]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "raw_material": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["flint", "chert", "obsidian", "quartzite", "quartz", "basalt", "other"]
+              },
+              "quality": {
+                "type": "string",
+                "enum": ["excellent", "good", "medium", "poor"]
+              },
+              "source": {
+                "type": "string",
+                "description": "Known or inferred source location"
+              }
+            }
+          },
+          "metrics": {
+            "type": "object",
+            "properties": {
+              "length_mm": {
+                "type": "number",
+                "minimum": 0
+              },
+              "width_mm": {
+                "type": "number",
+                "minimum": 0
+              },
+              "thickness_mm": {
+                "type": "number",
+                "minimum": 0
+              },
+              "weight_g": {
+                "type": "number",
+                "minimum": 0
+              },
+              "edge_angle_degrees": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 180
+              }
+            }
+          },
+          "morphological_indices": {
+            "type": "object",
+            "properties": {
+              "elongation_ratio": {
+                "type": "number",
+                "description": "Length/Width ratio"
+              },
+              "flatness_index": {
+                "type": "number",
+                "description": "Width/Thickness ratio"
+              },
+              "platform_index": {
+                "type": "number"
+              }
+            }
+          },
+          "condition": {
+            "type": "object",
+            "properties": {
+              "completeness": {
+                "type": "string",
+                "enum": ["complete", "proximal fragment", "medial fragment", "distal fragment", "broken"]
+              },
+              "preservation": {
+                "type": "string",
+                "enum": ["excellent", "good", "fair", "poor"]
+              },
+              "use_wear": {
+                "type": "boolean"
+              },
+              "patina": {
+                "type": "boolean"
+              }
+            }
+          },
+          "notes": {
+            "type": "string"
+          },
+          "references": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "description": "Bibliographic references"
+            }
+          },
+          "images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "filename": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "enum": ["photograph", "drawing", "3D model"]
+                },
+                "view": {
+                  "type": "string",
+                  "enum": ["dorsal", "ventral", "lateral", "profile", "all"]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

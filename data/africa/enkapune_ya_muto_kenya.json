@@ -1,0 +1,161 @@
+{
+  "site_info": {
+    "site_name": "Enkapune Ya Muto (Twilight Cave)",
+    "location": {
+      "country": "Kenya",
+      "region": "Central Rift Valley, Nakuru District",
+      "coordinates": {
+        "latitude": -0.5500,
+        "longitude": 36.2000
+      }
+    },
+    "chronology": {
+      "period": "Later Stone Age (LSA)",
+      "dating": {
+        "bp_range": {
+          "start": 46000,
+          "end": 40000
+        },
+        "method": "AMS"
+      }
+    },
+    "excavation_info": {
+      "excavator": "Stanley Ambrose",
+      "year": 1982,
+      "layer": "Lower levels"
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "EYM-LSA-001",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Bladelet Tools",
+        "specific_type": "Backed microlith",
+        "subtypes": ["geometric", "crescent"]
+      },
+      "technology": {
+        "blank_type": "bladelet",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt", "backing"],
+          "location": ["lateral left"]
+        }
+      },
+      "raw_material": {
+        "type": "obsidian",
+        "quality": "excellent",
+        "source": "Local obsidian sources (possibly Masai Gorge)"
+      },
+      "metrics": {
+        "length_mm": 18.4,
+        "width_mm": 7.2,
+        "thickness_mm": 2.3,
+        "weight_g": 0.3
+      },
+      "morphological_indices": {
+        "elongation_ratio": 2.56,
+        "flatness_index": 3.13
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": false,
+        "patina": false
+      },
+      "notes": "Crescent-shaped backed microlith made on obsidian bladelet, very early example of LSA technology",
+      "references": [
+        "Ambrose, S. H. (1998). Chronology of the Later Stone Age and food production in East Africa. Journal of Archaeological Science, 25: 377-392.",
+        "Ambrose, S. H. (2002). Small things remembered: Origins of early microlithic industries in sub-Saharan Africa."
+      ]
+    },
+    {
+      "artifact_id": "EYM-LSA-002",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Bladelet Tools",
+        "specific_type": "Backed bladelet",
+        "subtypes": ["straight back"]
+      },
+      "technology": {
+        "blank_type": "bladelet",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt", "backing"],
+          "location": ["lateral right"]
+        }
+      },
+      "raw_material": {
+        "type": "obsidian",
+        "quality": "excellent",
+        "source": "Local obsidian sources"
+      },
+      "metrics": {
+        "length_mm": 24.8,
+        "width_mm": 6.4,
+        "thickness_mm": 2.1,
+        "weight_g": 0.4
+      },
+      "morphological_indices": {
+        "elongation_ratio": 3.88,
+        "flatness_index": 3.05
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": false,
+        "patina": false
+      },
+      "notes": "Straight-backed bladelet, likely used as projectile insert",
+      "references": [
+        "Ambrose, S. H. (1998). Chronology of the Later Stone Age and food production in East Africa."
+      ]
+    },
+    {
+      "artifact_id": "EYM-LSA-003",
+      "typology": {
+        "classification_system": "Custom",
+        "primary_category": "Flake Tools",
+        "specific_type": "Small end scraper",
+        "subtypes": ["thumbnail scraper"]
+      },
+      "technology": {
+        "blank_type": "flake",
+        "production_technique": "direct percussion",
+        "retouch": {
+          "present": true,
+          "type": ["semi-abrupt"],
+          "location": ["distal"]
+        }
+      },
+      "raw_material": {
+        "type": "obsidian",
+        "quality": "excellent",
+        "source": "Local obsidian sources"
+      },
+      "metrics": {
+        "length_mm": 21.3,
+        "width_mm": 18.7,
+        "thickness_mm": 5.4,
+        "weight_g": 2.8,
+        "edge_angle_degrees": 62
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.14,
+        "flatness_index": 3.46
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Small thumbnail scraper showing use-wear on working edge",
+      "references": [
+        "Ambrose, S. H. (1998). Chronology of the Later Stone Age and food production in East Africa."
+      ]
+    }
+  ]
+}

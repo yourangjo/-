@@ -1,0 +1,209 @@
+{
+  "site_info": {
+    "site_name": "La Ferrassie",
+    "location": {
+      "country": "France",
+      "region": "Dordogne, Périgord",
+      "coordinates": {
+        "latitude": 44.9667,
+        "longitude": 0.9500
+      }
+    },
+    "chronology": {
+      "period": "Aurignacian",
+      "dating": {
+        "bp_range": {
+          "start": 43000,
+          "end": 38000
+        },
+        "method": "C14"
+      }
+    },
+    "excavation_info": {
+      "excavator": "Denis Peyrony",
+      "year": 1909,
+      "layer": "Upper layers"
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "LF-AUR-001",
+      "typology": {
+        "classification_system": "Sonneville-Bordes-Perrot",
+        "primary_category": "Blade Tools",
+        "specific_type": "Carinated end scraper",
+        "subtypes": ["steep retouch", "carinated form"],
+        "type_number": 8
+      },
+      "technology": {
+        "blank_type": "blade",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt", "semi-abrupt"],
+          "location": ["distal"]
+        }
+      },
+      "raw_material": {
+        "type": "flint",
+        "quality": "excellent",
+        "source": "Bergerac flint, local"
+      },
+      "metrics": {
+        "length_mm": 45.3,
+        "width_mm": 28.7,
+        "thickness_mm": 18.2,
+        "weight_g": 24.5,
+        "edge_angle_degrees": 75
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.58,
+        "flatness_index": 1.58
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Classic Aurignacian carinated scraper, showing typical steep working edge",
+      "references": [
+        "Peyrony, D. (1934). La Ferrassie. Préhistoire, 3: 1-92.",
+        "Sonneville-Bordes, D. de (1960). Le Paléolithique supérieur en Périgord."
+      ]
+    },
+    {
+      "artifact_id": "LF-AUR-002",
+      "typology": {
+        "classification_system": "Sonneville-Bordes-Perrot",
+        "primary_category": "Blade Tools",
+        "specific_type": "Dufour bladelet",
+        "subtypes": ["alternate retouch"],
+        "type_number": 87
+      },
+      "technology": {
+        "blank_type": "bladelet",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt", "backing"],
+          "location": ["lateral right"]
+        }
+      },
+      "raw_material": {
+        "type": "flint",
+        "quality": "excellent",
+        "source": "Bergerac flint, local"
+      },
+      "metrics": {
+        "length_mm": 32.1,
+        "width_mm": 8.4,
+        "thickness_mm": 3.2,
+        "weight_g": 1.2
+      },
+      "morphological_indices": {
+        "elongation_ratio": 3.82,
+        "flatness_index": 2.63
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "good",
+        "use_wear": false,
+        "patina": false
+      },
+      "notes": "Typical Dufour bladelet with alternate inverse retouch, characteristic of Early Aurignacian",
+      "references": [
+        "Peyrony, D. (1934). La Ferrassie. Préhistoire, 3: 1-92."
+      ]
+    },
+    {
+      "artifact_id": "LF-AUR-003",
+      "typology": {
+        "classification_system": "Sonneville-Bordes-Perrot",
+        "primary_category": "Blade Tools",
+        "specific_type": "Strangled blade",
+        "subtypes": ["bilateral notches"],
+        "type_number": 37
+      },
+      "technology": {
+        "blank_type": "blade",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["semi-abrupt"],
+          "location": ["bilateral"]
+        }
+      },
+      "raw_material": {
+        "type": "flint",
+        "quality": "good",
+        "source": "Bergerac flint, local"
+      },
+      "metrics": {
+        "length_mm": 52.8,
+        "width_mm": 22.3,
+        "thickness_mm": 8.1,
+        "weight_g": 11.3
+      },
+      "morphological_indices": {
+        "elongation_ratio": 2.37,
+        "flatness_index": 2.75
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "good",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Blade with bilateral notches creating strangled appearance",
+      "references": [
+        "Sonneville-Bordes, D. de (1960). Le Paléolithique supérieur en Périgord."
+      ]
+    },
+    {
+      "artifact_id": "LF-AUR-004",
+      "typology": {
+        "classification_system": "Sonneville-Bordes-Perrot",
+        "primary_category": "Blade Tools",
+        "specific_type": "Busked burin",
+        "subtypes": ["multiple spalls"],
+        "type_number": 27
+      },
+      "technology": {
+        "blank_type": "blade",
+        "production_technique": "prismatic blade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt"],
+          "location": ["lateral left", "distal"]
+        }
+      },
+      "raw_material": {
+        "type": "flint",
+        "quality": "excellent",
+        "source": "Bergerac flint, local"
+      },
+      "metrics": {
+        "length_mm": 48.9,
+        "width_mm": 25.6,
+        "thickness_mm": 10.3,
+        "weight_g": 15.7
+      },
+      "morphological_indices": {
+        "elongation_ratio": 1.91,
+        "flatness_index": 2.49
+      },
+      "condition": {
+        "completeness": "complete",
+        "preservation": "excellent",
+        "use_wear": true,
+        "patina": false
+      },
+      "notes": "Characteristic Aurignacian busked burin with multiple burin spalls",
+      "references": [
+        "Peyrony, D. (1934). La Ferrassie. Préhistoire, 3: 1-92.",
+        "Sonneville-Bordes, D. de (1960). Le Paléolithique supérieur en Périgord."
+      ]
+    }
+  ]
+}

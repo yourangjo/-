@@ -1,0 +1,84 @@
+{
+  "_comment": "This is a template for entering Late Paleolithic typological data. Copy this file and fill in the appropriate values.",
+  "site_info": {
+    "site_name": "Enter site name here",
+    "location": {
+      "country": "Country name",
+      "region": "Regional/provincial information",
+      "coordinates": {
+        "latitude": 0.0,
+        "longitude": 0.0
+      }
+    },
+    "chronology": {
+      "period": "Cultural period (e.g., Aurignacian, Gravettian, Magdalenian, LSA, Clovis, etc.)",
+      "dating": {
+        "bp_range": {
+          "start": 0,
+          "end": 0
+        },
+        "method": "C14 / AMS / OSL / TL / ESR / U-series / stratigraphic"
+      }
+    },
+    "excavation_info": {
+      "excavator": "Name of excavator/team",
+      "year": 1900,
+      "layer": "Stratigraphic layer information"
+    }
+  },
+  "artifacts": [
+    {
+      "artifact_id": "UNIQUE-ID-001",
+      "typology": {
+        "classification_system": "Bordes / Sonneville-Bordes-Perrot / Movius / Custom",
+        "primary_category": "Core Tools / Flake Tools / Blade Tools / Bladelet Tools / Projectile Points / Composite Tools / Debitage / Other",
+        "specific_type": "Specific tool type name",
+        "subtypes": ["subtype 1", "subtype 2"],
+        "type_number": 0
+      },
+      "technology": {
+        "blank_type": "flake / blade / bladelet / core / pebble / fragment",
+        "production_technique": "direct percussion / indirect percussion / pressure flaking / bipolar / Levallois / prismatic blade / microblade",
+        "retouch": {
+          "present": true,
+          "type": ["abrupt / semi-abrupt / flat / bifacial / invasive / backing"],
+          "location": ["distal / proximal / lateral left / lateral right / bilateral / circumferential"]
+        }
+      },
+      "raw_material": {
+        "type": "flint / chert / obsidian / quartzite / quartz / basalt / other",
+        "quality": "excellent / good / medium / poor",
+        "source": "Known or inferred source location"
+      },
+      "metrics": {
+        "length_mm": 0.0,
+        "width_mm": 0.0,
+        "thickness_mm": 0.0,
+        "weight_g": 0.0,
+        "edge_angle_degrees": 0
+      },
+      "morphological_indices": {
+        "elongation_ratio": 0.0,
+        "flatness_index": 0.0
+      },
+      "condition": {
+        "completeness": "complete / proximal fragment / medial fragment / distal fragment / broken",
+        "preservation": "excellent / good / fair / poor",
+        "use_wear": false,
+        "patina": false
+      },
+      "notes": "Any additional notes about the artifact",
+      "references": [
+        "Bibliographic reference 1",
+        "Bibliographic reference 2"
+      ],
+      "images": [
+        {
+          "filename": "image_file.jpg",
+          "type": "photograph / drawing / 3D model",
+          "view": "dorsal / ventral / lateral / profile / all"
+        }
+      ]
+    }
+  ]
+}
